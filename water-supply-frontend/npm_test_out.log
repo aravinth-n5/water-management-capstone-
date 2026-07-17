@@ -1,0 +1,366 @@
+
+> water-supply-frontend@0.1.0 test
+> react-scripts test --watchAll=false
+
+PASS src/App.test.js (36.718 s)
+FAIL src/FrontendComponents.test.js (39.032 s)
+  ● Console
+
+    console.error
+      MUI: You are providing a disabled `button` child to the Tooltip component.
+      A disabled element does not fire events.
+      Tooltip needs to listen to the child element's events to display the title.
+      
+      Add a simple wrapper element, such as a `span`.
+
+    [0m [90m 347 |[39m     })[33m;[39m
+     [90m 348 |[39m
+    [31m[1m>[22m[39m[90m 349 |[39m     render([33m<[39m[33mPredictionDashboard[39m zones[33m=[39m{mockZones} [33m/[39m[33m>[39m)[33m;[39m
+     [90m     |[39m           [31m[1m^[22m[39m
+     [90m 350 |[39m
+     [90m 351 |[39m     [90m// Expect header or title[39m
+     [90m 352 |[39m     expect(screen[33m.[39mgetByText([32m'Smart Analytics — Water Prediction'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m[0m
+
+      at node_modules/@mui/material/node/Tooltip/Tooltip.js:294:17
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at commitRootImpl (node_modules/react-dom/cjs/react-dom.development.js:26974:5)
+      at commitRoot (node_modules/react-dom/cjs/react-dom.development.js:26721:5)
+      at performSyncWorkOnRoot (node_modules/react-dom/cjs/react-dom.development.js:26156:3)
+      at flushSyncCallbacks (node_modules/react-dom/cjs/react-dom.development.js:12042:22)
+      at commitRootImpl (node_modules/react-dom/cjs/react-dom.development.js:26998:3)
+      at commitRoot (node_modules/react-dom/cjs/react-dom.development.js:26721:5)
+      at finishConcurrentRender (node_modules/react-dom/cjs/react-dom.development.js:26020:9)
+      at performConcurrentWorkOnRoot (node_modules/react-dom/cjs/react-dom.development.js:25848:7)
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at node_modules/@testing-library/react/dist/act-compat.js:46:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:189:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:291:10)
+      at Object.<anonymous> (src/FrontendComponents.test.js:349:11)
+
+    console.error
+      MUI: You are providing a disabled `button` child to the Tooltip component.
+      A disabled element does not fire events.
+      Tooltip needs to listen to the child element's events to display the title.
+      
+      Add a simple wrapper element, such as a `span`.
+
+    [0m [90m 361 |[39m   test([32m'PredictionDashboard handles empty prediction states without crashing'[39m[33m,[39m [36masync[39m () [33m=>[39m {
+     [90m 362 |[39m     [90m// Empty zones list[39m
+    [31m[1m>[22m[39m[90m 363 |[39m     render([33m<[39m[33mPredictionDashboard[39m zones[33m=[39m{[]} [33m/[39m[33m>[39m)[33m;[39m
+     [90m     |[39m           [31m[1m^[22m[39m
+     [90m 364 |[39m
+     [90m 365 |[39m     [90m// Ensure it renders key layout without crash[39m
+     [90m 366 |[39m     expect(screen[33m.[39mgetByText([32m'Smart Analytics — Water Prediction'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m[0m
+
+      at node_modules/@mui/material/node/Tooltip/Tooltip.js:294:17
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at commitRootImpl (node_modules/react-dom/cjs/react-dom.development.js:26974:5)
+      at commitRoot (node_modules/react-dom/cjs/react-dom.development.js:26721:5)
+      at performSyncWorkOnRoot (node_modules/react-dom/cjs/react-dom.development.js:26156:3)
+      at flushSyncCallbacks (node_modules/react-dom/cjs/react-dom.development.js:12042:22)
+      at commitRootImpl (node_modules/react-dom/cjs/react-dom.development.js:26998:3)
+      at commitRoot (node_modules/react-dom/cjs/react-dom.development.js:26721:5)
+      at finishConcurrentRender (node_modules/react-dom/cjs/react-dom.development.js:26020:9)
+      at performConcurrentWorkOnRoot (node_modules/react-dom/cjs/react-dom.development.js:25848:7)
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at node_modules/@testing-library/react/dist/act-compat.js:46:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:189:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:291:10)
+      at Object.<anonymous> (src/FrontendComponents.test.js:363:11)
+
+  ● Frontend Components Unit Tests › OTP Verification resend button cooldown timer logic
+
+    TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/resend code in 50s/i`
+
+    Here are the accessible roles:
+
+      heading:
+
+      Name "Verify Your Email":
+      [36m<h4[39m
+        [33mclass[39m=[32m"MuiTypography-root MuiTypography-h4 css-1830z55-MuiTypography-root"[39m
+      [36m/>[39m
+
+      --------------------------------------------------
+      paragraph:
+
+      Name "":
+      [36m<p[39m
+        [33mclass[39m=[32m"MuiTypography-root MuiTypography-body1 css-1ts76t1-MuiTypography-root"[39m
+      [36m/>[39m
+
+      Name "":
+      [36m<p[39m
+        [33mclass[39m=[32m"MuiTypography-root MuiTypography-body2 css-r40f8v-MuiTypography-root"[39m
+      [36m/>[39m
+
+      --------------------------------------------------
+      strong:
+
+      Name "":
+      [36m<strong />[39m
+
+      --------------------------------------------------
+      alert:
+
+      Name "":
+      [36m<div[39m
+        [33mclass[39m=[32m"MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorSuccess MuiAlert-standardSuccess MuiAlert-standard css-1s00fwq-MuiPaper-root-MuiAlert-root"[39m
+        [33mrole[39m=[32m"alert"[39m
+      [36m/>[39m
+
+      --------------------------------------------------
+      textbox:
+
+      Name "6-Digit Verification Code":
+      [36m<input[39m
+        [33maria-invalid[39m=[32m"false"[39m
+        [33mclass[39m=[32m"MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputAdornedStart css-1o9s3wi-MuiInputBase-input-MuiOutlinedInput-input"[39m
+        [33mid[39m=[32m":r7:"[39m
+        [33minputmode[39m=[32m"numeric"[39m
+        [33mmaxlength[39m=[32m"6"[39m
+        [33mpattern[39m=[32m"[0-9]*"[39m
+        [33mrequired[39m=[32m""[39m
+        [33mstyle[39m=[32m"text-align: center; font-size: 24px; letter-spacing: 8px; font-weight: bold;"[39m
+        [33mtype[39m=[32m"text"[39m
+        [33mvalue[39m=[32m""[39m
+      [36m/>[39m
+
+      --------------------------------------------------
+      button:
+
+      Name "Verify Code":
+      [36m<button[39m
+        [33mclass[39m=[32m"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-fullWidth Mui-disabled MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-fullWidth css-1hys4ep-MuiButtonBase-root-MuiButton-root"[39m
+        [33mdisabled[39m=[32m""[39m
+        [33mtabindex[39m=[32m"-1"[39m
+        [33mtype[39m=[32m"submit"[39m
+      [36m/>[39m
+
+      Name "Resend Code in 59s":
+      [36m<button[39m
+        [33mclass[39m=[32m"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary Mui-disabled MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary css-1atkptx-MuiButtonBase-root-MuiButton-root"[39m
+        [33mdisabled[39m=[32m""[39m
+        [33mtabindex[39m=[32m"-1"[39m
+        [33mtype[39m=[32m"button"[39m
+      [36m/>[39m
+
+      --------------------------------------------------
+      link:
+
+      Name "Back to Sign In":
+      [36m<a[39m
+        [33mhref[39m=[32m"/login"[39m
+      [36m/>[39m
+
+      --------------------------------------------------
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"MuiBox-root css-8it649"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-14om8g3-MuiPaper-root-MuiCard-root"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"MuiCardContent-root css-7y7oae-MuiCardContent-root"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"MuiBox-root css-3b2wtl"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"MuiBox-root css-1dza328"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1ha5wk2-MuiSvgIcon-root"[39m
+                    [33mdata-testid[39m=[32m"EmailIcon"[39m
+                    [33mfocusable[39m=[32m"false"[39m
+                    [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [36m>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m0 4-8 5-8-5V6l8 5 8-5z"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</div>[39m
+                [36m<h4[39m
+                  [33mclass[39m=[32m"MuiTypography-root MuiTypography-h4 css-1830z55-MuiTypography-root"[39m
+                [36m>[39m
+                  [0mVerify Your Email[0m
+                [36m</h4>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"MuiTypography-root MuiTypography-body1 css-1ts76t1-MuiTypography-root"[39m
+                [36m>[39m
+                  [0mWe've sent a 6-digit OTP code to [0m
+                  [36m<strong>[39m
+                    [0myour email[0m
+                  [36m</strong>[39m
+                  [0m.[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorSuccess MuiAlert-standardSuccess MuiAlert-standard css-1s00fwq-MuiPaper-root-MuiAlert-root"[39m
+                [33mrole[39m=[32m"alert"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"MuiAlert-icon css-1ytlwq5-MuiAlert-icon"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1vooibu-MuiSvgIcon-root"[39m
+                    [33mdata-testid[39m=[32m"SuccessOutlinedIcon"[39m
+                    [33mfocusable[39m=[32m"false"[39m
+                    [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [36m>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4C12.76,4 13.5,4.11 14.2, 4.31L15.77,2.74C14.61,2.26 13.34,2 12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0, 0 22,12M7.91,10.08L6.5,11.5L11,16L21,6L19.59,4.58L11,13.17L7.91,10.08Z"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"MuiAlert-message css-1pxa9xg-MuiAlert-message"[39m
+                [36m>[39m
+                  [0mA new verification code has been sent to your email.[0m
+                [36m</div>[39m
+              [36m</div>[39m
+              [36m<form>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"MuiFormControl-root MuiFormControl-marginNormal MuiFormControl-fullWidth MuiTextField-root css-s8jqo4-MuiFormControl-root-MuiTextField-root"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-required MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-1jy569b-MuiFormLabel-root-MuiInputLabel-root"[39m
+                    [33mdata-shrink[39m=[32m"true"[39m
+                    [33mfor[39m=[32m":r7:"[39m
+                    [33mid[39m=[32m":r7:-label"[39m
+                  [36m>[39m
+                    [0m6-Digit Verification Code[0m
+                    [36m<span[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"MuiFormLabel-asterisk MuiInputLabel-asterisk css-wgai2y-MuiFormLabel-asterisk"[39m
+                    [36m>[39m
+                      [0m [0m
+                      [0m*[0m
+                    [36m</span>[39m
+                  [36m</label>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart css-8j6b76-MuiInputBase-root-MuiOutlinedInput-root"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-outlined MuiInputAdornment-sizeMedium css-ittuaa-MuiInputAdornment-root"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mclass[39m=[32m"notranslate"[39m
+                      [36m>[39m
+                        [0m​[0m
+                      [36m</span>[39m
+                      [36m<svg[39m
+                        [33maria-hidden[39m=[32m"true"[39m
+                        [33mclass[39m=[32m"MuiSvgIcon-root MuiSvgIcon-colorAction MuiSvgIcon-fontSizeMedium css-11pbyhm-MuiSvgIcon-root"[39m
+                        [33mdata-testid[39m=[32m"VpnKeyIcon"[39m
+                        [33mfocusable[39m=[32m"false"[39m
+                        [33mviewBox[39m=[32m"0 0 24 24"[39m
+                      [36m>[39m
+                        [36m<path[39m
+                          [33md[39m=[32m"M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2"[39m
+                        [36m/>[39m
+                      [36m</svg>[39m
+                    [36m</div>[39m
+                    [36m<input[39m
+                      [33maria-invalid[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputAdornedStart css-1o9s3wi-MuiInputBase-input-MuiOutlinedInput-input"[39m
+                      [33mid[39m=[32m":r7:"[39m
+                      [33minputmode[39m=[32m"numeric"[39m
+                      [33mmaxlength[39m=[32m"6"[39m
+                      [33mpattern[39m=[32m"[0-9]*"[39m
+                      [33mrequired[39m=[32m""[39m
+                      [33mstyle[39m=[32m"text-align: center; font-size: 24px; letter-spacing: 8px; font-weight: bold;"[39m
+                      [33mtype[39m=[32m"text"[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m/>[39m
+                    [36m<fieldset[39m
+                      [33maria-hidden[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"MuiOutlinedInput-notchedOutline css-r01yff-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"[39m
+                    [36m>[39m
+                      [36m<legend[39m
+                        [33mclass[39m=[32m"css-sl37lx-MuiNotchedOutlined-root"[39m
+                      [36m>[39m
+                        [36m<span>[39m
+                          [0m6-Digit Verification Code[0m
+                          [0m [0m
+                          [0m*[0m
+                        [36m</span>[39m
+                      [36m</legend>[39m
+                    [36m</fieldset>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-fullWidth Mui-disabled MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-fullWidth css-1hys4ep-MuiButtonBase-root-MuiButton-root"[39m
+                  [33mdisabled[39m=[32m""[39m
+                  [33mtabindex[39m=[32m"-1"[39m
+                  [33mtype[39m=[32m"submit"[39m
+                [36m>[39m
+                  [0mVerify Code[0m
+                [36m</button>[39m
+              [36m</form>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"MuiBox-root css-1pelxs2"[39m
+              [36m>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary Mui-disabled MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary css-1atkptx-MuiButtonBase-root-MuiButton-root"[39m
+                  [33mdisabled[39m=[32m""[39m
+                  [33mtabindex[39m=[32m"-1"[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0mResend Code in 59s[0m
+                [36m</button>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"MuiTypography-root MuiTypography-body2 css-r40f8v-MuiTypography-root"[39m
+                [36m>[39m
+                  [36m<a[39m
+                    [33mhref[39m=[32m"/login"[39m
+                  [36m>[39m
+                    [0mBack to Sign In[0m
+                  [36m</a>[39m
+                [36m</p>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 174 |[39m       jest[33m.[39madvanceTimersByTime([35m10000[39m)[33m;[39m
+     [90m 175 |[39m     })[33m;[39m
+    [31m[1m>[22m[39m[90m 176 |[39m     expect(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/resend code in 50s/i[39m }))[33m.[39mtoBeDisabled()[33m;[39m
+     [90m     |[39m                   [31m[1m^[22m[39m
+     [90m 177 |[39m   })[33m;[39m
+     [90m 178 |[39m
+     [90m 179 |[39m   [90m// ==========================================[39m[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+      at node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+      at getByRole (node_modules/@testing-library/dom/dist/query-helpers.js:95:19)
+      at Object.<anonymous> (src/FrontendComponents.test.js:176:19)
+
+Test Suites: 1 failed, 1 passed, 2 total
+Tests:       1 failed, 12 passed, 13 total
+Snapshots:   0 total
+Time:        43.209 s, estimated 51 s
+Ran all test suites.

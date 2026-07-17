@@ -1,0 +1,99 @@
+FAIL src/FrontendComponents.test.js
+  ● Test suite failed to run
+
+    Jest encountered an unexpected token
+
+    Jest failed to parse a file. This happens e.g. when your code or its dependencies use non-standard JavaScript syntax, or when Jest is not configured to support such syntax.
+
+    Out of the box Jest supports Babel, which will be used to transform your files into valid JS based on your Babel configuration.
+
+    By default "node_modules" folder is ignored by transformers.
+
+    Here's what you can do:
+     • If you are trying to use ECMAScript Modules, see https://jestjs.io/docs/ecmascript-modules for how to enable it.
+     • If you are trying to use TypeScript, see https://jestjs.io/docs/getting-started#using-typescript
+     • To have some of your "node_modules" files transformed, you can specify a custom "transformIgnorePatterns" in your config.
+     • If you need a custom transformation specify a "transform" option in your config.
+     • If you simply want to mock your non-JS modules (e.g. binary assets) you can stub them out with the "moduleNameMapper" config option.
+
+    You'll find more details and examples of these config options in the docs:
+    https://jestjs.io/docs/configuration
+    For information about custom transformations, see:
+    https://jestjs.io/docs/code-transformation
+
+    Details:
+
+    SyntaxError: C:\cn\project1\water-supply-frontend\src\FrontendComponents.test.js: Support for the experimental syntax 'jsx' isn't currently enabled (21:44):
+
+    [0m [90m 19 |[39m   [36mreturn[39m {
+     [90m 20 |[39m     [33m...[39m[33mOriginalRecharts[39m[33m,[39m
+    [31m[1m>[22m[39m[90m 21 |[39m     [33mResponsiveContainer[39m[33m:[39m ({ children }) [33m=>[39m [33m<[39m[33mdiv[39m data[33m-[39mtestid[33m=[39m[32m"responsive-container"[39m[33m>[39m{children}[33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+     [90m    |[39m                                            [31m[1m^[22m[39m
+     [90m 22 |[39m   }[33m;[39m
+     [90m 23 |[39m })[33m;[39m
+     [90m 24 |[39m[0m
+
+    Add @babel/preset-react (https://github.com/babel/babel/tree/main/packages/babel-preset-react) to the 'presets' section of your Babel config to enable transformation.
+    If you want to leave it as-is, add @babel/plugin-syntax-jsx (https://github.com/babel/babel/tree/main/packages/babel-plugin-syntax-jsx) to the 'plugins' section to enable parsing.
+
+    If you already added the plugin for this syntax to your config, it's possible that your config isn't being loaded.
+    You can re-run Babel with the BABEL_SHOW_CONFIG_FOR environment variable to show the loaded configuration:
+    	npx cross-env BABEL_SHOW_CONFIG_FOR=C:\cn\project1\water-supply-frontend\src\FrontendComponents.test.js <your build command>
+    See https://babeljs.io/docs/configuration#print-effective-configs for more info.
+
+      at toParseError (node_modules/@babel/parser/src/parse-error.ts:95:45)
+      at Parser.raise (node_modules/@babel/parser/src/tokenizer/index.ts:1504:19)
+      at Parser.expectOnePlugin (node_modules/@babel/parser/src/tokenizer/index.ts:1569:18)
+      at Parser.parseExprAtom (node_modules/@babel/parser/src/parser/expression.ts:1272:22)
+      at Parser.parseExprSubscripts (node_modules/@babel/parser/src/parser/expression.ts:742:23)
+      at Parser.parseUpdate (node_modules/@babel/parser/src/parser/expression.ts:721:21)
+      at Parser.parseMaybeUnary (node_modules/@babel/parser/src/parser/expression.ts:683:23)
+      at Parser.parseMaybeUnaryOrPrivate (node_modules/@babel/parser/src/parser/expression.ts:417:14)
+      at Parser.parseExprOps (node_modules/@babel/parser/src/parser/expression.ts:429:23)
+      at Parser.parseMaybeConditional (node_modules/@babel/parser/src/parser/expression.ts:384:23)
+      at Parser.parseMaybeAssign (node_modules/@babel/parser/src/parser/expression.ts:301:21)
+      at Parser.parseFunctionBody (node_modules/@babel/parser/src/parser/expression.ts:2607:14)
+      at Parser.parseArrowExpression (node_modules/@babel/parser/src/parser/expression.ts:2562:10)
+      at Parser.parseParenAndDistinguishExpression (node_modules/@babel/parser/src/parser/expression.ts:1850:12)
+      at Parser.parseExprAtom (node_modules/@babel/parser/src/parser/expression.ts:1170:21)
+      at Parser.parseExprSubscripts (node_modules/@babel/parser/src/parser/expression.ts:742:23)
+      at Parser.parseUpdate (node_modules/@babel/parser/src/parser/expression.ts:721:21)
+      at Parser.parseMaybeUnary (node_modules/@babel/parser/src/parser/expression.ts:683:23)
+      at Parser.parseMaybeUnaryOrPrivate (node_modules/@babel/parser/src/parser/expression.ts:417:14)
+      at Parser.parseExprOps (node_modules/@babel/parser/src/parser/expression.ts:429:23)
+      at Parser.parseMaybeConditional (node_modules/@babel/parser/src/parser/expression.ts:384:23)
+      at Parser.parseMaybeAssign (node_modules/@babel/parser/src/parser/expression.ts:301:21)
+      at callback (node_modules/@babel/parser/src/parser/expression.ts:257:12)
+      at Parser.allowInAnd (node_modules/@babel/parser/src/parser/expression.ts:3197:12)
+      at Parser.parseMaybeAssignAllowIn (node_modules/@babel/parser/src/parser/expression.ts:256:17)
+      at Parser.parseMaybeAssignAllowInOrVoidPattern (node_modules/@babel/parser/src/parser/expression.ts:3311:17)
+      at Parser.parseObjectProperty (node_modules/@babel/parser/src/parser/expression.ts:2328:16)
+      at Parser.parseObjPropValue (node_modules/@babel/parser/src/parser/expression.ts:2391:12)
+      at Parser.parsePropertyDefinition (node_modules/@babel/parser/src/parser/expression.ts:2231:17)
+      at Parser.parseObjectLike (node_modules/@babel/parser/src/parser/expression.ts:2098:21)
+      at Parser.parseExprAtom (node_modules/@babel/parser/src/parser/expression.ts:1181:21)
+      at Parser.parseExprSubscripts (node_modules/@babel/parser/src/parser/expression.ts:742:23)
+      at Parser.parseUpdate (node_modules/@babel/parser/src/parser/expression.ts:721:21)
+      at Parser.parseMaybeUnary (node_modules/@babel/parser/src/parser/expression.ts:683:23)
+      at Parser.parseMaybeUnaryOrPrivate (node_modules/@babel/parser/src/parser/expression.ts:417:14)
+      at Parser.parseExprOps (node_modules/@babel/parser/src/parser/expression.ts:429:23)
+      at Parser.parseMaybeConditional (node_modules/@babel/parser/src/parser/expression.ts:384:23)
+      at Parser.parseMaybeAssign (node_modules/@babel/parser/src/parser/expression.ts:301:21)
+      at Parser.parseExpressionBase (node_modules/@babel/parser/src/parser/expression.ts:226:23)
+      at callback (node_modules/@babel/parser/src/parser/expression.ts:217:39)
+      at Parser.allowInAnd (node_modules/@babel/parser/src/parser/expression.ts:3192:16)
+      at Parser.parseExpression (node_modules/@babel/parser/src/parser/expression.ts:217:17)
+      at Parser.parseReturnStatement (node_modules/@babel/parser/src/parser/statement.ts:1115:28)
+      at Parser.parseStatementContent (node_modules/@babel/parser/src/parser/statement.ts:543:21)
+      at Parser.parseStatementLike (node_modules/@babel/parser/src/parser/statement.ts:482:17)
+      at Parser.parseStatementListItem (node_modules/@babel/parser/src/parser/statement.ts:431:17)
+      at Parser.parseBlockOrModuleBlockBody (node_modules/@babel/parser/src/parser/statement.ts:1444:16)
+      at Parser.parseBlockBody (node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+      at Parser.parseBlock (node_modules/@babel/parser/src/parser/statement.ts:1385:10)
+      at Parser.parseFunctionBody (node_modules/@babel/parser/src/parser/expression.ts:2621:24)
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        1.15 s
+Ran all test suites matching /src\\FrontendComponents.test.js/i.

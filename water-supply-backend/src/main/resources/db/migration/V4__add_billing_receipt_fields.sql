@@ -1,0 +1,4 @@
+ALTER TABLE bills
+ADD COLUMN paid_at DATETIME NULL,
+ADD COLUMN transaction_ref VARCHAR(100) NULL,
+ADD COLUMN usage_liters DOUBLE NULL;

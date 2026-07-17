@@ -1,0 +1,175 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.watersupply:water-supply-backend >----------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.15:run (default-cli) > test-compile @ water-supply-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ water-supply-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ water-supply-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ water-supply-backend ---
+[INFO] skip non existing resourceDirectory C:\cn\project1\water-supply-backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ water-supply-backend ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.5.15:run (default-cli) < test-compile @ water-supply-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.15:run (default-cli) @ water-supply-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.15)
+
+2026-07-11T11:36:34.672+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] c.w.w.WaterSupplyBackendApplication      : Starting WaterSupplyBackendApplication using Java 21.0.10 with PID 6660 (C:\cn\project1\water-supply-backend\target\classes started by Aishwarya in C:\cn\project1\water-supply-backend)
+2026-07-11T11:36:34.687+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] c.w.w.WaterSupplyBackendApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-07-11T11:36:35.102+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-11T11:36:35.103+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-11T11:36:39.131+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-11T11:36:39.665+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 362 ms. Found 10 JPA repository interfaces.
+2026-07-11T11:36:48.474+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-07-11T11:36:48.555+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-11T11:36:48.555+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-07-11T11:36:49.038+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-11T11:36:49.071+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 13936 ms
+2026-07-11T11:36:50.805+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-11T11:36:51.217+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-07-11T11:36:51.382+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-11T11:36:53.408+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-11T11:36:53.624+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-11T11:36:55.642+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2214f758
+2026-07-11T11:36:55.651+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-11T11:36:56.046+05:30  WARN 6660 --- [water-supply-backend] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-11T11:36:56.121+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-11T11:37:01.844+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-11T11:37:03.192+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-11T11:37:05.364+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-07-11T11:37:05.366+05:30  WARN 6660 --- [water-supply-backend] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-07-11T11:37:07.703+05:30  WARN 6660 --- [water-supply-backend] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-11T11:37:12.694+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-07-11T11:37:12.843+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-07-11T11:37:12.874+05:30  INFO 6660 --- [water-supply-backend] [  restartedMain] c.w.w.WaterSupplyBackendApplication      : Started WaterSupplyBackendApplication in 41.786 seconds (process running for 43.945)
+2026-07-11T11:37:13.217+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-11T11:37:13.218+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-11T11:37:13.225+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: update users set password=?,role=?,username=? where id=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: update users set password=?,role=?,username=? where id=?
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.user_id=?
+? Default users enforced: 123
+Hibernate: select count(*) from zones z1_0
+Hibernate: select count(*) from leakages l1_0
+Hibernate: select count(*) from maintenance m1_0
+Hibernate: select count(*) from bills b1_0
+2026-07-11T11:38:39.730+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-3] c.watersupply.controller.AuthController  : Login attempt for user: admin
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2026-07-11T11:38:41.670+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-3] c.watersupply.controller.AuthController  : User admin logged in successfully
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select count(*) from zones z1_0
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select count(*) from leakages l1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select count(*) from consumers c1_0
+Hibernate: select count(*) from maintenance m1_0
+Hibernate: select b1_0.id,b1_0.amount,b1_0.billing_date,b1_0.consumer_id,b1_0.due_date,b1_0.status from bills b1_0
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select count(*) from zones z1_0
+Hibernate: select count(*) from leakages l1_0
+Hibernate: select count(*) from consumers c1_0
+Hibernate: select count(*) from maintenance m1_0
+Hibernate: select b1_0.id,b1_0.amount,b1_0.billing_date,b1_0.consumer_id,b1_0.due_date,b1_0.status from bills b1_0
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select count(*) from zones z1_0 where z1_0.id=?
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0 where z1_0.id=?
+2026-07-11T11:39:09.260+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-1] c.watersupply.controller.AuthController  : Login attempt for user: admin
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2026-07-11T11:39:09.926+05:30  INFO 6660 --- [water-supply-backend] [nio-8080-exec-1] c.watersupply.controller.AuthController  : User admin logged in successfully
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select count(*) from zones z1_0
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select count(*) from leakages l1_0
+Hibernate: select count(*) from consumers c1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select count(*) from maintenance m1_0
+Hibernate: select b1_0.id,b1_0.amount,b1_0.billing_date,b1_0.consumer_id,b1_0.due_date,b1_0.status from bills b1_0
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select count(*) from zones z1_0
+Hibernate: select count(*) from leakages l1_0
+Hibernate: select count(*) from consumers c1_0
+Hibernate: select count(*) from maintenance m1_0
+Hibernate: select b1_0.id,b1_0.amount,b1_0.billing_date,b1_0.consumer_id,b1_0.due_date,b1_0.status from bills b1_0
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select u1_0.id,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select count(*) from zones z1_0 where z1_0.id=?
+Hibernate: select c1_0.id,c1_0.address,c1_0.balance,c1_0.current_usage,c1_0.name,c1_0.user_id,c1_0.zone_id from consumers c1_0 where c1_0.zone_id=?
+Hibernate: select p1_0.id,p1_0.anomaly,p1_0.average_baseline,p1_0.change_percent,p1_0.generated_at,p1_0.predicted_usage,p1_0.prediction_date,p1_0.trend,p1_0.zone_id from predictions p1_0 where p1_0.zone_id=? and p1_0.prediction_date between ? and ? order by p1_0.prediction_date
+Hibernate: select z1_0.id,z1_0.location,z1_0.name,z1_0.status,z1_0.water_level from zones z1_0 where z1_0.id=?
+^C
